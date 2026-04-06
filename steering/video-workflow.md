@@ -12,6 +12,32 @@
 3. Review the change requests with the user
 4. Begin implementing the requested changes
 
+## Standard Output Format
+
+When processing one or more videos, always present results in this format:
+
+```
+## Video Feedback Review
+
+### Video 1: [filename]
+Duration: Xs | Segments: N | Frames: N
+
+| # | Description | Requested Change | Confidence | Target File(s) |
+|---|-------------|-----------------|------------|----------------|
+| 1 | [what was shown/said] | [specific change] | 🟢/🟡/🔴 | `File.swift` |
+| 2 | ... | ... | ... | ... |
+
+### Video 2: [filename]
+...
+
+## Task List
+- [ ] 1. [actionable task derived from change request 1]
+- [ ] 2. [actionable task derived from change request 2]
+- [ ] ...
+```
+
+When the user says "review videos", find all new .mp4/.MP4/.mov/.MOV files in ~/Downloads, process each one, and present the combined results in this format. Number tasks sequentially across all videos.
+
 ## Tips for Best Results
 
 - The user should enable the microphone when starting iPhone screen recording (long-press the Screen Recording button in Control Center, toggle mic on)
