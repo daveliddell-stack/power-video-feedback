@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "video-feedback": {
+      "command": "python3",
+      "args": ["server.py"],
+      "env": {
+        "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+      }
+    }
+  }
+}
